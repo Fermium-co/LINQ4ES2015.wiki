@@ -10,13 +10,13 @@ same type of the items in the source collection and returns true or false.
 **Samples:**
 
 ```javascript
-let animals = ["Koala", "Kangaroo","Spider", "Wombat","Snake","Emu","Shark","Sting-Ray","Jellyfish"];
+let animals = ["Koala", "Kangaroo", "Spider", "Wombat", "Snake", "Emu", "Shark", "Sting-Ray", "Jellyfish"];
 let q = animals.asEnumerable()
-  .where(a => a.indexOf("S") === 0 && a.length > 5)
+  .where(a=> a.indexOf("S") === 0 && a.length > 5)
   .toArray();
 
 console.log('using where clause ...');
 
-for (let index = 0; index < q.length; index++) 
+for (let index = 0; index < q.length; index++)
   console.log(q[index]);
 ```
