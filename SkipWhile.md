@@ -1,6 +1,6 @@
 **Description:**
 
-SkipWhile is the opposite of TakeWhile. Again a predicate is specified but this time items that meet 
+SkipWhile is the opposite of [TakeWhile](https://github.com/Fermium-co/LINQ4ES2015/wiki/TakeWhile). Again a predicate is specified but this time items that meet 
 the condition are skipped. When an item is encountered that causes the predicate to return false, 
 this item and all that follow it are returned.
 
