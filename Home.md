@@ -84,3 +84,19 @@ So where method will works until take method satisfaction.
 Each generator function can stops other generators from producing more items by breaking their execution.
 
 This results into better performance.
+
+**Use object initializers { name : 'A' ,lName: 'AA' } in lambda expressions:**
+
+Consider following example:
+
+```javascript
+
+let test = [{ name: 'A', lName: 'AA' }, { name: 'B', lName: 'BB' }].asEnumerable().select(person => ({ name: person.name, lName: person.lName, fullName: person.name + ' ' + person.lName })).toArray();
+
+```
+
+Note that we've used () for object initializer inside of lambda expression of select method.
+
+select(person => **(**{ name: person.name, lName: person.lName, fullName: person.name + ' ' + person.lName }**)**).
+
+You may experience some troubles when you're not using () for object initializers inside of lambda expression.
