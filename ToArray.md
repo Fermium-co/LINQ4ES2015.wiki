@@ -1,6 +1,7 @@
 **Description:**
-This method extracts all of items from source (enumerable) and returns an array.
-Query of this method will be executed immediately and result copied into the new array.
+
+This method extracts all of items from source generator and returns an array.
+Query of this method will be executed immediately and result will be copied into the new array.
 Use this method to execute queries and get their results immediately.
 
 **Samples:**
