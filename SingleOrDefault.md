@@ -1,7 +1,7 @@
 **Description:**
 
 This method similar to [single](https://github.com/Fermium-co/LINQ4ES2015/wiki/Single) method . However if the sequence or result 
-predicate function is empty returns null instead of throwing exception.
+of predicate function is empty, it returns null instead of throwing exception.
 
 **Sample:**
 
