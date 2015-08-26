@@ -1,6 +1,6 @@
 **Description:**
 
-This method takes an index as an argument then return an item related to its index.
+This method takes an index as an argument, then returns an item related to its index.
 
 **Sample:**
 
@@ -8,9 +8,9 @@ This method takes an index as an argument then return an item related to its ind
 
 let items = ['One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'];
 
-let elementAt = items.asEnumerable().elementAt(5);
+let itemElementAt5 = items.asEnumerable().elementAt(5);
 
-console.log(elementAt);
+console.log(itemElementAt5);
 
 ```
 
