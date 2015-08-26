@@ -1,7 +1,6 @@
 **Description:**
 
-This method is similar to [FirstOrDefault](https://github.com/Fermium-co/LINQ4ES2015/wiki/FirstOrDefault) . if last item of sequence or last items which predicate condition is true 
-be empty, it returns null.
+This method is similar to [FirstOrDefault](https://github.com/Fermium-co/LINQ4ES2015/wiki/FirstOrDefault). But it returns last item.
 
 **Sample:**
 
