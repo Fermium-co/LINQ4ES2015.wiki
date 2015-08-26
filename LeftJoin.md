@@ -2,7 +2,7 @@
 
 You should use [GroupJoin](https://github.com/Fermium-co/LINQ4ES2015/wiki/GroupJoin), [SelectMany](https://github.com/Fermium-co/LINQ4ES2015/wiki/SelectMany) and [DefaultIfEmpty](https://github.com/Fermium-co/LINQ4ES2015/wiki/DefaultIfEmpty) together to make Left Join possible.
 
-Take a look at following sample:
+Take a look at following sample: (Jerry Mawler has no book in booksData)
 
 **Sample:**
 
