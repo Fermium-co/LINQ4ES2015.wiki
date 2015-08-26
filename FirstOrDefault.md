@@ -18,8 +18,7 @@ console.log(first);
 
 **Description:**
 
-You can use argument as a predicate. The returned value is the first item of the 
-list that the condition returns true.
+You can pass an argument as a predicate. The returned value is the first item of the list that matches that predicate criteria.
 
 **Sample:**
 
