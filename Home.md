@@ -6,10 +6,10 @@ This wiki demonstrates what does each method do with a brief description and som
 
 To start, you should be familiar with following items:
 
-**1- Iterables:**
+**Iterables:**
 An object is iterable if it defines its iteration behavior, such as what values are looped over in a for..of construct. Some built-in types, such as Array or Map, have a default iteration behavior.
 
-**2- Generators:**
+**Generators:**
 They allow you to define an iterative algorithm by writing a single function.
 For example, our Where method, has a iterative algorithm, that returns items which are matched by a passed predicate.
 
@@ -23,6 +23,8 @@ Consider this example:
 ```javascript
 let numericCharacters = 'Number12IsTwelve'.asEnumerable().where(num => !isNaN(num)); 
 ```
+
+**Deferred Execution:**
 
 In this sample, our numericCharacters will not be executed, because of Generator's nature.
 Generators should be iterated to get executed.
@@ -56,3 +58,25 @@ Calling someNumberGenerator.toArray(); causes generator to be executed two times
 It would be better, if you declare a variable and assign your array result to that variable.
 Iterating the result array, will not execute the generator again.
 
+**Smart execution:**
+
+Consider following example:
+
+```javascript
+
+    let result = [0, 1, 2, 2, 3, 4, 5, 6, 7, 8, 9].asEnumerable()
+      .where(num => num % 2 == 0)
+      .take(3)
+      .orderByDescending(num => num)
+      .select(num => '[' + num + ']')
+      .distinct()
+      .toArray();
+
+```
+
+In this sample, where's predicate will be executed only 4 times, because of take(3) method wants only 3 items.
+So where method will works until take method satisfaction.
+
+Each generator function can stops other generators from producing more items by breaking their execution.
+
+This results into better performance.
