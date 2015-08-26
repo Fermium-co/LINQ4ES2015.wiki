@@ -1,7 +1,6 @@
 **Description:**
 
-This method return takes default value as an argument and checks if collection is empty returns default value 
-otherwise returns new instance of source list.
+This method takes default value as an argument and a source. Then it checks if source is empty, returns default value, otherwise it returns source.
 
 **Sample:**
 
@@ -26,7 +25,7 @@ if default value argument is not null new item is default value otherwise new it
 let empty = [];
 let items = ['One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'];
 
-defaultIfEmpty = empty.asEnumerable().defaultIfEmpty('default value').toArray();
+let defaultIfEmpty = empty.asEnumerable().defaultIfEmpty('default value').toArray();
 console.log(defaultIfEmpty);
 
 defaultIfEmpty = empty.asEnumerable().defaultIfEmpty().toArray();
