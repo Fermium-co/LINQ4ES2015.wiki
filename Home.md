@@ -19,9 +19,24 @@ This is a powerful aspect of our library, because it's based on standards.
 You can use [AsEnumerable](https://github.com/Fermium-co/LINQ4ES2015/wiki/AsEnumerable) method to convert arrays, objects and strings to generators.
 
 Consider this example:
+
 ```javascript
-let numericCharacters = 'Number12IsTwelve'.asEnumerable().where(num => !isNaN(num)); Characters 
+let numericCharacters = 'Number12IsTwelve'.asEnumerable().where(num => !isNaN(num)); 
 ```
+
 In this sample, our numericCharacters will not be executed, because of Generator's nature.
 Generators should be iterated to get executed.
 Our [toArray](https://github.com/Fermium-co/LINQ4ES2015/wiki/ToArray) method, iterates a Generator, and then it returns an Array, so this method will execute the Generator Function. This is called *Deferred Execution*
+
+Consider this example:
+
+```javascript
+let someNumber = 2;
+let someNumbersGenerator = [1,2,3,4,5,6].asEnumerable().where(num => num % someNumber == 0);
+someNumber = 3;
+let someNumberArray = someNumberGenerator.toArray();
+```
+
+Instead of [2,4,6], the result will be [3,6] !
+Because the where method will be executed when the generator gets iterated (by toArray for example). And when the Where method is being executed, the someNumber is 3, it's not 2.
+
