@@ -15,7 +15,7 @@ let exceptWithoutComparer = set1.asEnumerable().except(set2).toArray();
 
 console.log('Except method without comparer ...');
 
-for (var index = 0; index < exceptWithoutComparer.length; index++)
+for (let index = 0; index < exceptWithoutComparer.length; index++)
   console.log(exceptWithoutComparer[index]);
 
 let exceptWithComparer = set1.asEnumerable().except(set2, (a, b) => a.toLowerCase() === b.toLowerCase()).toArray();
