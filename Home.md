@@ -95,8 +95,8 @@ let test = [{ name: 'A', lName: 'AA' }, { name: 'B', lName: 'BB' }].asEnumerable
 
 ```
 
-Note that we've used () for object initializer inside of lambda expression of select method.
+Note that we've putted our object initializer inside of lambda expression of select method into ().
 
-select(person => **(**{ name: person.name, lName: person.lName, fullName: person.name + ' ' + person.lName }**)**).
+select(person => **(** { name: person.name, ... } **)**).
 
 You may experience some troubles when you're not using () for object initializers inside of lambda expression.
