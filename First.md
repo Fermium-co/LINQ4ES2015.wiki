@@ -1,6 +1,6 @@
 **Description:**
 
-This method returns the first item from sequence. We can use this method without argument.
+This method returns the first item from sequence. We can use this method without passing any argument.
 
 **Sample:**
 
@@ -34,14 +34,14 @@ catch (err) {
 
 **Description:**
 
-You can use argument as a predicate. The returned value is the first item of the 
-list that the condition returns true. 
+You can pass an argument as a predicate. The returned value is the first item of the 
+list that matches that predicate criteria.
 
 **Sample:**
 
 ```javascript
 
-first = items.asEnumerable().first(item => item.length == 5);
+let first = items.asEnumerable().first(item => item.length == 5);
 
 console.log('first item is equals 5 length => ' + first);
 
