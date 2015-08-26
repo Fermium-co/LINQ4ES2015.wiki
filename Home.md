@@ -55,10 +55,12 @@ let someNumberArray = someNumberGenerator.toArray();
 Instead of [2,4,6], the result will be [3,6] !
 Because the where method will be executed when the generator gets iterated (by toArray for example). And when the Where method is being executed, the someNumber is 3, it's not 2. someNumber is captured into where predicate by something called [closure](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures).
 
+**Don't iterate a generator multiple times:**
+
 You should avoid from iterating a generator multiple times, because it will be executed from scratch every time.
-Calling someNumberGenerator.toArray(); causes generator to be executed two times.
-It would be better, if you declare a variable and assign your array result to that variable.
-Iterating the result array, will not execute the generator again.
+Calling someNumberGenerator.toArray(); two times causes generator to be executed two times.
+It would be better to declare a variable and assign your array result to that variable.
+Iterating the result array, will not execute the generator again, and you can use that array how many times you want, without any extra costs.
 
 **Smart execution:**
 
