@@ -2,6 +2,8 @@
 
 This method takes default value as an argument and a source. Then it checks if source is empty, returns default value, otherwise it returns source.
 
+DefaultIfEmpty, can be used in [LeftJoin](https://github.com/Fermium-co/LINQ4ES2015/wiki/LeftJoin/) queries.
+
 **Sample:**
 
 ```javascript
