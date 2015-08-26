@@ -23,7 +23,7 @@ If collection is empty or index is out of range an exception will be thrown.
 ```javascript
 
 try {
-  elementAt = empty.asEnumerable().elementAt(5);
+  let itemElementAt5 = empty.asEnumerable().elementAt(5);
 }
 catch (err) {
   console.error(err.message);
