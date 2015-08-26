@@ -1,6 +1,6 @@
 **Description:**
 
-The Union operator allows the contents of two collections to be combined into a single resultant list. 
+The Union operator allows the items of two collections to be combined into a single resultant list. 
 If any duplicated items are identified, they are removed. This gives the same results
 [Distinct](https://github.com/Fermium-co/LINQ4ES2015/wiki/Distinct) method and [Concat](https://github.com/Fermium-co/LINQ4ES2015/wiki/Distinct) method.
 
