@@ -1,9 +1,8 @@
 **Description:**
 
   This method's parameter is used to extract a child collection from each parent item.
-  Finally all of the child collection are combined , or flattened , into a single array.
-  Let`s extend above sample employees list that employee objects include a collection of strings
-  holding the skills. When the SelectMany method is used to read the Skills collections , the four 
+  Finally all of the child collections will be combined into one collection containing all previews collections items, in flattened format.
+  In following sample, when the SelectMany method is used to read the Skills collections , the four 
   set of skills are extracted and the combined into a single array.
 
 **Samples:**
