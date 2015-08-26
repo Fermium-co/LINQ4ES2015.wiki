@@ -2,7 +2,7 @@
 
 A join can be achieved on any data as long as both data sources share a common column value.
 Although the concept of joining in-memory collections isn’t a common pattern today.
-We add to above stock list category list which has common property 
+This sample contains stock list & category list which have common property. 
 
 **Samples:**
 
