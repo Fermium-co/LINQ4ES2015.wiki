@@ -1,9 +1,9 @@
 **Description:**
 
 These allow two collections to be combined in a join operation based on matching key values. 
-The results are then grouped into keyed collections that may be aggregated.
-A grouped join provides similar functionality to grouping and joining. An outer list and 
-an inner list are joined into a single entity and then grouped so that each outer element 
+Then the results will be grouped into keyed collections that may be aggregated.
+A grouped join provides similar functionality to [grouping](https://github.com/Fermium-co/LINQ4ES2015/wiki/GroupBy) and [joining](https://github.com/Fermium-co/LINQ4ES2015/wiki/Join).
+An outer list and an inner list will be joined into a single entity and then grouped so that each outer element 
 is paired with the list of matching inner items
 
 **Samples:**
