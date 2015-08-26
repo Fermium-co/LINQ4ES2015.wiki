@@ -3,13 +3,12 @@
 Grouping operators return collections of the source elements grouped by some algorithm.
 This method provides the ability to organise information into groups.
 you can specify a key based on the data held in a collection. The source data is then 
-segregated into several enumerable lists, each containing all of the items with a matching key.
+segregated into several iterable lists, each containing all of the items with a matching key.
 For example, you may group a collection of stock items by their categories. The result is a 
 group of collections, one for each unique category, each containing all of the products in 
 that category.
 Grouping of data has many uses. You may decide to group a large data set and display one group 
-at a time through the user interface. The user may be able to change the visible group using a 
-combo box or selection of radio buttons. You may also group the information so that you can aggregate 
+at a time through the user interface. You may also group the information so that you can aggregate 
 the data, obtaining sums, averages or other aggregations for each group.
 
 **Samples:**
