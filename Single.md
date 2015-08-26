@@ -1,6 +1,6 @@
 **Description:**
 
-This method return single result. When you expect sequence contains one item . 
+This method returns single item. When you expect sequence contains one item . 
 If sequence has more than one element or is empty the method throws an exception.
 
 **Sample:**
