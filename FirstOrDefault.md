@@ -1,6 +1,6 @@
 **Description:**
 
-This method is similar to first method , However if no item exists , it does not throw an exception.
+This method is similar to [first](https://github.com/Fermium-co/LINQ4ES2015/wiki/First) method , However if no item exists , it does not throw an exception.
 It returns null.
 
 ```javascript
