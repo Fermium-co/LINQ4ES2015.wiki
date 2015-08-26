@@ -28,6 +28,17 @@ In this sample, our numericCharacters will not be executed, because of Generator
 Generators should be iterated to get executed.
 Our [toArray](https://github.com/Fermium-co/LINQ4ES2015/wiki/ToArray) method, iterates a Generator, and then it returns an Array, so this method will execute the Generator Function. This is called *Deferred Execution*
 
+Note that deferred execution will not occur when the last calling method is not a generator function.
+For example, where is a Generator Function, but [any](https://github.com/Fermium-co/LINQ4ES2015/wiki/Any) is not, because its result is bool.
+So this code will be executed immediately:
+
+```javascript
+
+let isThereAnyEvenNumber = [1,2,3].asEnumerable().any(num => num % 2 == 0);
+// isThereAnyEvenNumber will be true.
+
+``` 
+
 Consider this example:
 
 ```javascript
@@ -44,3 +55,4 @@ You should avoid from iterating a generator multiple times, because it will be e
 Calling someNumberGenerator.toArray(); causes generator to be executed two times.
 It would be better, if you declare a variable and assign your array result to that variable.
 Iterating the result array, will not execute the generator again.
+
