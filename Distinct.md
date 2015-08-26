@@ -1,7 +1,7 @@
 **Description:**
 
-This method is used to generate a list of unique items from a single collection, filtering out any 
-duplicate data.
+This method is used to generate a list of unique items from a single source, by filtering out any 
+duplicate items.
 The sample code below finds all of the distinct values from the first example array. Note that the 
 duplicated D has been removed but the two A's are still present because one is lower case and the 
 other is capitalized.
