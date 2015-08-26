@@ -15,8 +15,8 @@ console.log(defaultIfEmpty);
 
 **Description:**
 
-If source collection is empty , a new collection will be generated and new item will be added to it.
-if default value argument is not null new item is default value otherwise new item is undefined.
+If the source is empty , a new source will be created and new item will be added to it.
+If default value argument is not null, the new item will be a passed default value, otherwise new item will be undefined.
 
 **Sample:**
 
