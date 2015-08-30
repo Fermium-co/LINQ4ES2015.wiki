@@ -5,6 +5,8 @@
   In following sample, when the SelectMany method is used to read the Skills collections , the four 
   set of skills are extracted and the combined into a single array.
 
+Note that you can pas a resultSelector at the end of arguments list, so you can project the final result of selectMany. So you can avoid from calling select method after selectMany in case you want projected results.
+
 **Samples:**
 
 ```javascript
