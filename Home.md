@@ -1,4 +1,4 @@
-# Welcome
+**Welcome**
 
 Welcome to the LINQ4ES2015 (LINQ for ES 2015) wiki.
 
@@ -6,11 +6,11 @@ This wiki demonstrates what does each method do with a brief description and som
 
 To start, you should be familiar with following items:
 
-## Iterables
+**Iterables**
 
 An object is iterable if it defines its iteration behavior, such as what values are looped over in a for..of construct. Some built-in types, such as Array or Map, have a default iteration behavior.
 
-## Generators
+**Generators**
 
 They allow you to define an iterative algorithm by writing a single function.
 For example, our Where method, has an iterative algorithm, that returns items which are matched by a passed predicate.
