@@ -12,7 +12,9 @@ same type of the items in the source collection and returns true or false.
 ```javascript
 let animals = ["Koala", "Kangaroo", "Spider", "Wombat", "Snake", "Emu", "Shark", "Sting-Ray", "Jellyfish"];
 let q = animals.asEnumerable()
-  .where(a=> a.indexOf("S") === 0 && a.length > 5)
+  .where(a => a.indexOf("S") === 0 && a.length > 5)
+/*You can write following where instead:
+  .where((a,index) => index is index of a, you can write more complex predicates then. )*/
   .toArray();
 
 console.log('using where clause ...');
