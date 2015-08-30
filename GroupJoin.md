@@ -6,6 +6,8 @@ A grouped join provides similar functionality to [grouping](https://github.com/F
 An outer list and an inner list will be joined into a single entity and then grouped so that each outer element 
 is paired with the list of matching inner items
 
+Note that there is an optional argument, named comparer at the end of arguments list, which accepts a function to make keys comparison customizable.
+
 **Samples:**
 
 ```javascript
