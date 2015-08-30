@@ -1,15 +1,17 @@
-**Welcome**
+# Welcome
 
-Welcome to the LINQ4ES2015 (LINQ for ES 2015) wiki
+Welcome to the LINQ4ES2015 (LINQ for ES 2015) wiki.
 
 This wiki demonstrates what does each method do with a brief description and some handy samples.
 
 To start, you should be familiar with following items:
 
-**Iterables:**
+## Iterables
+
 An object is iterable if it defines its iteration behavior, such as what values are looped over in a for..of construct. Some built-in types, such as Array or Map, have a default iteration behavior.
 
-**Generators:**
+## Generators
+
 They allow you to define an iterative algorithm by writing a single function.
 For example, our Where method, has an iterative algorithm, that returns items which are matched by a passed predicate.
 
@@ -24,7 +26,8 @@ Consider this example:
 let numericCharacters = 'Number12IsTwelve'.asEnumerable().where(c => !isNaN(c)); 
 ```
 
-**Deferred Execution:**
+
+## Deferred Execution
 
 In this sample, our numericCharacters will not be executed, because of Generator's nature.
 Generators should be iterated to get executed.
@@ -41,7 +44,8 @@ let isThereAnyEvenNumber = [1,2,3].asEnumerable().any(num => num % 2 == 0);
 
 ``` 
 
-**Closure side effect**
+
+##Closure side effect
 
 Consider this example:
 
@@ -55,14 +59,16 @@ let someNumberArray = someNumberGenerator.toArray();
 Instead of [2,4,6], the result will be [3,6] !
 Because the where method will be executed when the generator gets iterated (by toArray for example). And when the Where method is being executed, the someNumber is 3, it's not 2. someNumber is captured into where predicate by something called [closure](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures).
 
-**Don't iterate a generator multiple times:**
+
+**Don't iterate a generator multiple times**
 
 You should avoid iterating a generator multiple times, because it will be executed from scratch every time.
 Calling someNumberGenerator.toArray(); two times causes generator to be executed two times.
 It would be better to declare a variable and assign your array result to that variable.
 Iterating the result array, will not execute the generator again, and you can use that array how many times you want, without any extra costs.
 
-**Smart execution:**
+
+## Smart execution
 
 Consider following example:
 
@@ -85,7 +91,8 @@ Each generator function can stops other generators from producing more items by 
 
 This results into better performance.
 
-**Use object initializers { name : 'A' ,lName: 'AA' } in lambda expressions:**
+
+**Using object definition { name : 'A' ,lName: 'AA' } in lambda expressions:**
 
 Consider following example:
 
