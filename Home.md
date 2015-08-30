@@ -91,9 +91,8 @@ Each generator function can stops other generators from producing more items by 
 
 This results into better performance.
 
-
-
-**Using object definition { name : 'A' ,lName: 'AA' } in lambda expressions:**
+ 
+**Using object definition in lambda expressions:**
 
 Consider following example:
 
