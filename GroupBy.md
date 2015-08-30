@@ -11,6 +11,8 @@ Grouping of data has many uses. You may decide to group a large data set and dis
 at a time through the user interface. You may also group the information so that you can aggregate 
 the data, obtaining sums, averages or other aggregations for each group.
 
+Note that there is an optional argument, named comparer at the end of arguments list, which accepts a function to make keys comparison customizable.
+
 **Samples:**
 
 ```javascript
