@@ -4,6 +4,8 @@ A join can be achieved on any data as long as both data sources share a common c
 Although the concept of joining in-memory collections isn’t a common pattern today.
 This sample contains stock list & category list which have common property. 
 
+Note that there is an optional argument, named comparer at the end of arguments list, which accepts a function to make comparison customizable.
+
 **Samples:**
 
 ```javascript
