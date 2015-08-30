@@ -11,7 +11,7 @@ An object is iterable if it defines its iteration behavior, such as what values 
 
 **Generators:**
 They allow you to define an iterative algorithm by writing a single function.
-For example, our Where method, has a iterative algorithm, that returns items which are matched by a passed predicate.
+For example, our Where method, has an iterative algorithm, that returns items which are matched by a passed predicate.
 
 Note: You can use our LINQ methods on any ECMA 2015 based generator function.
 This is a powerful aspect of our library, because it's based on standards.
@@ -21,7 +21,7 @@ You can use [AsEnumerable](https://github.com/Fermium-co/LINQ4ES2015/wiki/AsEnum
 Consider this example:
 
 ```javascript
-let numericCharacters = 'Number12IsTwelve'.asEnumerable().where(num => !isNaN(num)); 
+let numericCharacters = 'Number12IsTwelve'.asEnumerable().where(c => !isNaN(c)); 
 ```
 
 **Deferred Execution:**
@@ -31,7 +31,7 @@ Generators should be iterated to get executed.
 Our [toArray](https://github.com/Fermium-co/LINQ4ES2015/wiki/ToArray) method, iterates a Generator, and then it returns an Array, so this method will execute the Generator Function. This is called *Deferred Execution*
 
 Note that deferred execution will not occur when the last calling method is not a generator function.
-For example, where is a Generator Function, but [any](https://github.com/Fermium-co/LINQ4ES2015/wiki/Any) is not, because its result is bool.
+For example, where is a Generator Function, but [any](https://github.com/Fermium-co/LINQ4ES2015/wiki/Any) is not, because its result is a boolean.
 So this code will be executed immediately:
 
 ```javascript
@@ -57,7 +57,7 @@ Because the where method will be executed when the generator gets iterated (by t
 
 **Don't iterate a generator multiple times:**
 
-You should avoid from iterating a generator multiple times, because it will be executed from scratch every time.
+You should avoid iterating a generator multiple times, because it will be executed from scratch every time.
 Calling someNumberGenerator.toArray(); two times causes generator to be executed two times.
 It would be better to declare a variable and assign your array result to that variable.
 Iterating the result array, will not execute the generator again, and you can use that array how many times you want, without any extra costs.
@@ -68,13 +68,13 @@ Consider following example:
 
 ```javascript
 
-    let result = [0, 1, 2, 2, 3, 4, 5, 6, 7, 8, 9].asEnumerable()
-      .where(num => num % 2 == 0)
-      .take(3)
-      .orderByDescending(num => num)
-      .select(num => '[' + num + ']')
-      .distinct()
-      .toArray();
+let result = [0, 1, 2, 2, 3, 4, 5, 6, 7, 8, 9].asEnumerable()
+  .where(num => num % 2 == 0)
+  .take(3)
+  .orderByDescending(num => num)
+  .select(num => '[' + num + ']')
+  .distinct()
+  .toArray();
 
 ```
 
@@ -91,12 +91,14 @@ Consider following example:
 
 ```javascript
 
-let test = [{ name: 'A', lName: 'AA' }, { name: 'B', lName: 'BB' }].asEnumerable().select(person => ({ name: person.name, lName: person.lName, fullName: person.name + ' ' + person.lName })).toArray();
+let test = [{ name: 'A', lName: 'AA' }, { name: 'B', lName: 'BB' }].asEnumerable()
+    .select(person => ({ name: person.name, lName: person.lName, fullName: person.name + ' ' + person.lName }))
+    .toArray();
 
 ```
 
-Note that we've putted our object initializer inside of lambda expression of select method into ().
+Note that in select method, we put the object definition of lambda expression inside parentheses:
 
-select(person => **(** { name: person.name, ... } **)**).
+select(person => ( { name: person.name, ... } ) ).
 
-You may experience some troubles when you're not using () for object initializers inside of lambda expression.
+You may experience some troubles when you're not using () for object definitions inside of lambda expression, because {} will be considered as function body definition.
