@@ -103,7 +103,7 @@ let test = [{ name: 'A', lName: 'AA' }, { name: 'B', lName: 'BB' }].asEnumerable
 Note that in select method, we put the object definition of lambda expression inside parentheses:
 
 ```javascript
-select(person => ( { name: person.name, ... } ) )
+...  .select(person => ( { name: person.name, ... } ) )  ...
 ```
 
 You may experience some troubles when you're not using () for object definitions inside of lambda expression, because {} will be considered as function body definition.
